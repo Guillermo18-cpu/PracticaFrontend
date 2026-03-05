@@ -1,0 +1,169 @@
+<!-- Declaración del tipo de documento.
+     Indica que estamos usando HTML5 -->
+<!DOCTYPE html>
+
+<!-- Etiqueta raíz del documento.
+     lang="es" indica que el idioma principal es español -->
+<html lang="es">
+
+<head>
+    <!-- Define la codificación de caracteres.
+         UTF-8 permite usar tildes, ñ, símbolos, etc. -->
+    <meta charset="UTF-8">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>MyLogo</title>
+
+    <!-- Vinculación del archivo CSS externo.
+         Esto separa estructura (HTML) de diseño (CSS) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <!-- Representa la cabecera del sitio web -->
+    <header>
+
+        <!-- Contenedor general para centrar el contenido -->
+        <div class="container header-container">
+
+            <!-- Logo o nombre del sitio.
+                 h1 es el título principal del documento -->
+            <h1 class="logo">MyLogo</h1>
+
+            <!-- Navegación principal del sitio -->
+            <nav>
+                <!-- Lista no ordenada para el menú -->
+                <ul class="menu">
+
+                    <!-- Cada elemento del menú -->
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <!-- Contiene el contenido principal del sitio -->
+    <main class="container">
+
+        <!-- ===== Sección de artículos ===== -->
+        <!-- section agrupa contenido temáticamente relacionado -->
+        <section class="articles">
+
+            <!-- article representa contenido independiente -->
+            <article class="card">
+
+                <!-- Contenedor de imagen -->
+                <div class="card-image">
+                    <img src="img/Salchi.jpg" alt="Imagen artículo">
+                </div>
+
+                <!-- Título del artículo -->
+                <h2>Salchipapa</h2>
+
+                <!-- Párrafo descriptivo -->
+                <p>Disfruto demasiado salir los fines de semana a comer esta comida, ya sea barata o cara.</p>
+
+            </article>
+
+            <!-- Segundo -->
+            <article class="card">
+
+                <div class="card-image">
+                    <img src="img/Fifa.jpg" alt="Imagen artículo">
+                </div>
+                <h2>FC 26</h2>
+                <p>Videojuego que podría jugar por horas sin aburrirme.</p>
+
+            </article>
+
+        </section>
+
+        <!-- ===== Sección de formulario ===== -->
+        <section class="contact">
+
+            <!-- Título de la sección -->
+            <h2>Contact Form</h2>
+
+            <!-- Formulario (sin funcionalidad backend) -->
+            <form>
+
+                <!-- Etiqueta descriptiva del campo -->
+                <label>Name:</label>
+                <input type="text">
+
+                <label>Email:</label>
+                <input type="email">
+
+                <label>Message:</label>
+                <textarea></textarea>
+
+                <!-- Botón de envío -->
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+        <!-- ===== Sección de tabla ===== -->
+        <section class="scores">
+
+            <h2>Student Scores</h2>
+
+            <!-- Tabla de datos -->
+            <table>
+
+                <!-- Encabezado de la tabla -->
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>HTML</th>
+                        <th>CSS</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+
+                <!-- Cuerpo de la tabla -->
+                <tbody>
+                    <tr>
+                        <td>John</td>
+                        <td>80</td>
+                        <td>90</td>
+                        <td>170</td>
+                    </tr>
+
+                    <tr>
+                        <td>Jane</td>
+                        <td>85</td>
+                        <td>95</td>
+                        <td>180</td>
+                    </tr>
+                </tbody>
+
+                <!-- Pie de tabla -->
+                <tfoot>
+                    <tr>
+                        <!-- colspan permite que la celda ocupe varias columnas -->
+                        <td colspan="3">Total</td>
+                        <td>350</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <!-- Representa el pie de página -->
+    <footer>
+        <p>Contact us at: info@example.com</p>
+    </footer>
+
+</body>
+</html>
